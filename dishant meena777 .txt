@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A sample website concept for The Local Store grocery shop in Ratanada, Jodhpur.">
+  <title>The Local Store | Fresh Groceries, Everyday Essentials</title>
+  <style>
+    :root{--green:#1f5b43;--green2:#2f7959;--cream:#fbf8ef;--ink:#20352b;--muted:#64736a;--gold:#e9b84e}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+    header{background:#fffdf7;border-bottom:1px solid #e9e4d7;position:sticky;top:0;z-index:5}
+    .nav{max-width:1100px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-size:21px;font-weight:800;color:var(--green);letter-spacing:-.5px}.brand span{color:var(--gold)}
+    nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-weight:600;font-size:14px}
+    .hero{background:linear-gradient(115deg,#174a36,#367b58);color:white;padding:72px 22px}
+    .hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+    .eyebrow{color:#f5d98d;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(38px,6vw,62px);line-height:1.04;margin:14px 0 18px;letter-spacing:-2px}
+    .hero p{font-size:18px;color:#e5f0e8;max-width:570px}
+    .btn{display:inline-block;background:var(--gold);color:#253b2e;text-decoration:none;padding:13px 21px;border-radius:9px;font-weight:800;margin:12px 10px 0 0}
+    .btn.alt{background:transparent;border:1px solid #c7dfce;color:white}
+    .produce{min-height:260px;border-radius:24px;background:radial-gradient(circle at 30% 35%,#f5d47b 0 12%,transparent 13%),radial-gradient(circle at 65% 40%,#e66b45 0 15%,transparent 16%),radial-gradient(circle at 48% 72%,#8dbb60 0 17%,transparent 18%),linear-gradient(135deg,#f8e9bc,#c7dfb4);display:flex;align-items:end;justify-content:center;padding:24px;color:#214531;font-weight:800;font-size:18px;text-align:center;box-shadow:0 18px 40px #0b2b1b55}
+    section{max-width:1100px;margin:auto;padding:58px 22px}
+    .section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:32px;margin:0 0 8px;color:var(--green)}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .tile{background:white;border:1px solid #eee8db;border-radius:16px;padding:22px 16px;text-align:center;box-shadow:0 5px 18px #243b2b0a}
+    .emoji{font-size:35px}.tile h3{margin:10px 0 4px;color:var(--green)}.tile p{margin:0;color:var(--muted);font-size:13px}
+    .about{background:#eef3e9;border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+    .about h2{color:var(--green);font-size:30px;margin:0 0 10px}.about p{color:#52645a}
+    .note{font-size:12px;color:#6d786f}
+    .contact{background:#fff;border:1px solid #e9e4d7;border-radius:18px;padding:25px}
+    .contact p{margin:8px 0;color:#52645a}.contact strong{color:var(--green)}
+    footer{background:#153e2d;color:#e7f0e9;text-align:center;padding:25px 18px;font-size:13px}
+    @media(max-width:720px){.hero-inner,.about{grid-template-columns:1fr}.produce{min-height:190px}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.hero{padding:52px 20px}section{padding:42px 18px}}
+  </style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">THE LOCAL<span>•</span> STORE</div>
+  <nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+  <div class="hero" id="home"><div class="hero-inner">
+    <div>
+      <div class="eyebrow">Your neighbourhood grocery store</div>
+      <h1>Fresh choices.<br>Everyday value.</h1>
+      <p>Your everyday essentials, pantry favourites and fresh grocery needs — all in one convenient neighbourhood store.</p>
+      <a class="btn" href="#contact">Contact the store</a>
+      <a class="btn alt" href="#categories">Explore categories</a>
+    </div>
+    <div class="produce" aria-label="Colourful fresh produce illustration">GOOD FOOD, GOOD DAYS</div>
+  </div></div>
+
+  <section id="categories">
+    <div class="section-head"><h2>Shop everyday essentials</h2><p>A simple look at the kinds of products available.</p></div>
+    <div class="grid">
+      <div class="tile"><div class="emoji">🥬</div><h3>Fresh produce</h3><p>Fruits and vegetables</p></div>
+      <div class="tile"><div class="emoji">🥛</div><h3>Dairy & breakfast</h3><p>Milk and breakfast basics</p></div>
+      <div class="tile"><div class="emoji">🌾</div><h3>Staples</h3><p>Rice, flour, pulses and more</p></div>
+      <div class="tile"><div class="emoji">🧼</div><h3>Home essentials</h3><p>Daily household needs</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div><div class="eyebrow" style="color:#8b6a22">Local convenience</div><h2>Your neighbourhood store</h2>
+        <p>We want grocery shopping to feel simple and convenient. Visit the store for your daily essentials and ask the team about current product availability.</p>
+        <p class="note">This is a sample website concept prepared independently for the store owner to review.</p>
+      </div>
+      <div class="contact" id="contact">
+        <h2 style="margin:0 0 12px;color:var(--green)">Get in touch</h2>
+        <p><strong>Store:</strong> The Local Store</p>
+        <p><strong>Address:</strong> Plot No. 2, Defence Lab Road, opposite Army Recruiting Camp, Subash Colony, Ratanada, Jodhpur, Rajasthan 342011, India</p>
+        <p><strong>Phone:</strong> +91 91167 80291 <span class="note">(please verify with the owner)</span></p>
+        <a class="btn" href="tel:+919116780291">Call the store</a>
+        <a class="btn" style="background:#e8efe5" href="https://www.google.com/maps/search/?api=1&query=The+Local+Store+Ratanada+Jodhpur" target="_blank" rel="noopener">Find on map</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <strong>The Local Store</strong><br>
+  Independent demo concept — not an official store website. Details, phone number, products, hours and services must be confirmed and approved by the owner before publication.
+</footer>
+</body>
+</html>
